@@ -1,0 +1,7 @@
+{
+  "name": "Pamflex",
+  "description": "A fully responsive, modern AI-powered search interface modeled after Perplexity AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
